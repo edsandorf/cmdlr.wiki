@@ -1,1 +1,1 @@
-URL: [https://cmdlr.edsandorf.com](https://cmdlr.edsandorf.com)
+URL: [https://cmdlr.edsandorf.me](https://cmdlr.edsandorf.me)
